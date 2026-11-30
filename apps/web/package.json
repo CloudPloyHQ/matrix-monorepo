@@ -1,0 +1,7 @@
+{
+  "name": "cloudploy-matrix-monorepo-web",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "22" },
+  "scripts": { "build": "node build.js", "start": "node server.js" }
+}
